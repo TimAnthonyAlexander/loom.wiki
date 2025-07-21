@@ -31,4 +31,4 @@
 ---
 
 > **Get Started:**  
-> [Installation](./installation.md) | [Quick Start](./quickstart.md) | [Task System](./Task-System) | [LLM Configuration](./llm.md) | [Security](./security.md)
+> [Installation](./Installation) | [Quick Start](./Quick-Start) | [Task System](./Task-System) | [LLM Configuration](./LLM) | [Security](./Security)
